@@ -349,6 +349,7 @@ export const caseStudies = [
       { label: tx("Original English Plan", "الخطة الإنجليزية الأصلية"), file: "/files/Karmol_Original_Marketing_Plan_EN.docx", format: "DOCX" },
       { label: tx("Final Integrated Plan", "الخطة النهائية المتكاملة والموسعة"), file: "/files/Karmol_Final_Plan_EN.docx", format: "DOCX" },
     ] satisfies Deliverable[],
+    liveSite: { label: tx("Visit the Karmol Website", "زيارة موقع كرمول"), url: "https://hiba-karmol.ai.studio/" },
   },
   {
     id: "laundry",

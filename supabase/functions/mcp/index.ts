@@ -348,7 +348,8 @@ var caseStudies = [
       { label: tx("Arabic Marketing Plan", "\u062E\u0637\u0629 \u0627\u0644\u0639\u0645\u0644 \u0627\u0644\u062A\u0633\u0648\u064A\u0642\u064A\u0629 \u2014 \u0639\u0631\u0628\u064A"), file: "/files/Karmol_Arabic_Marketing_Plan.pdf", format: "PDF" },
       { label: tx("Original English Plan", "\u0627\u0644\u062E\u0637\u0629 \u0627\u0644\u0625\u0646\u062C\u0644\u064A\u0632\u064A\u0629 \u0627\u0644\u0623\u0635\u0644\u064A\u0629"), file: "/files/Karmol_Original_Marketing_Plan_EN.docx", format: "DOCX" },
       { label: tx("Final Integrated Plan", "\u0627\u0644\u062E\u0637\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u0627\u0644\u0645\u062A\u0643\u0627\u0645\u0644\u0629 \u0648\u0627\u0644\u0645\u0648\u0633\u0639\u0629"), file: "/files/Karmol_Final_Plan_EN.docx", format: "DOCX" }
-    ]
+    ],
+    liveSite: { label: tx("Visit the Karmol Website", "\u0632\u064A\u0627\u0631\u0629 \u0645\u0648\u0642\u0639 \u0643\u0631\u0645\u0648\u0644"), url: "https://hiba-karmol.ai.studio/" }
   },
   {
     id: "laundry",
