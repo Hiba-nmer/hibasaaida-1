@@ -423,3 +423,23 @@ export const achievements = [
     ),
   },
 ];
+
+export const karmolSite = {
+  url: "https://hiba-karmol.ai.studio/",
+  logo: "https://hiba-karmol.ai.studio/assets/karmoul-logo-full.png",
+  eyebrow: tx("Live brand experience", "تجربة علامة تفاعلية"),
+  title: tx("The Karmol Brand Website", "موقع هوية كرمول"),
+  tagline: tx("“Karmol makes the flavor — it doesn't buy it.”", "«كرمول بصنع النكهة، ما بشتريها»"),
+  description: tx(
+    "An interactive website I built from the Karmol marketing plan. It turns the strategy into a living brand guide: the logo philosophy, how the identity applies to packaging, and a before-and-after product preview — so the owner can see the relaunch before it is printed.",
+    "موقع تفاعلي بنيته من خطة كرمول التسويقية، يحوّل الاستراتيجية إلى دليل هوية حيّ: فلسفة الشعار، وتطبيق الهوية على العبوات، ومعاينة المنتجات قبل وبعد — حتى يرى صاحب المحمص إعادة الإطلاق قبل الطباعة.",
+  ),
+  highlights: [
+    { title: tx("Coffee bean", "حبة البن"), desc: tx("Roasting and grinding to order", "التحميص والطحن الفوري حسب الطلب") },
+    { title: tx("Green leaf", "الورقة النباتية"), desc: tx("100% natural spices and nuts", "بهارات ومكسرات طبيعية 100%") },
+    { title: tx("Mortar & pestle", "الهاون والمدقّ"), desc: tx("Hand-crafted, weighed blends", "صنعة يدوية وخلط بميزان") },
+    { title: tx("Four-point sparkle", "البريق الرباعي"), desc: tx("Final quality check on every pack", "فحص الجودة النهائي لكل عبوة") },
+  ],
+  sections: [tx("Logo philosophy", "فلسفة الشعار"), tx("Packaging mockups", "تطبيق الهوية على العبوات"), tx("Before / after preview", "معاينة قبل وبعد")],
+  cta: tx("Explore the live website", "استكشفي الموقع مباشرة"),
+};

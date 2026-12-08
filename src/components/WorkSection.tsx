@@ -14,7 +14,7 @@ import designChanel from "@/assets/design-chanel.png";
 import designFlowers from "@/assets/design-flowers.jpg";
 import designBurger from "@/assets/design-burger.jpg";
 
-import { caseStudies, supportingProjects, siteCopy, designTitles } from "@/content/portfolio";
+import { karmolSite, caseStudies, supportingProjects, siteCopy, designTitles } from "@/content/portfolio";
 import { useLanguage } from "@/context/LanguageContext";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
