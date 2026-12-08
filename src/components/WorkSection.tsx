@@ -14,7 +14,8 @@ import designChanel from "@/assets/design-chanel.png";
 import designFlowers from "@/assets/design-flowers.jpg";
 import designBurger from "@/assets/design-burger.jpg";
 
-import { karmolSite, caseStudies, supportingProjects, siteCopy, designTitles } from "@/content/portfolio";
+import { caseStudies, supportingProjects, siteCopy, designTitles } from "@/content/portfolio";
+import KarmolSiteCard from "./KarmolSiteCard";
 import { useLanguage } from "@/context/LanguageContext";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
@@ -30,6 +31,7 @@ const WorkSection = () => {
  <div className="space-y-16">{caseStudies.map((project, i) => <article key={project.id} className="grid items-start gap-8 border-t border-border pt-8 lg:grid-cols-2">
  <div><span className="font-serif text-4xl text-primary/50">{project.number}</span><h3 className="mt-4 text-3xl leading-tight text-foreground">{t(project.title)}</h3><p className="mt-3 text-primary">{t(project.subtitle)}</p><p className="mt-5 leading-relaxed text-muted-foreground">{t(project.overview)}</p><div className="mt-5 flex flex-wrap gap-2">{project.tags.map(tag => <span key={tag.en} className="rounded border border-border px-3 py-1 text-xs text-muted-foreground">{t(tag)}</span>)}</div></div>
  <div><img src={i === 0 ? workKarmolPlan : workLaundry} alt={t(project.title)} className="aspect-[4/3] w-full rounded-lg object-cover" /><h4 className="mb-3 mt-6 text-lg text-foreground">{t(siteCopy.work.deliverables)}</h4><div className="flex flex-col items-start gap-3">{project.deliverables.map(d => <Button asChild variant="outline" key={d.file} className="h-auto max-w-full justify-start whitespace-normal py-3 text-start"><a href={d.file} download={d.file.split('/').pop()}><Download className="me-3 h-4 w-4 shrink-0" /><span>{t(d.label)} · {d.format}</span></a></Button>)}{"liveSite" in project && project.liveSite && <Button asChild className="h-auto max-w-full justify-start whitespace-normal py-3 text-start"><a href={project.liveSite.url} target="_blank" rel="noopener noreferrer"><ExternalLink className="me-3 h-4 w-4 shrink-0" /><span>{t(project.liveSite.label)}</span></a></Button>}</div></div>
+ {project.id === "karmol" && <div className="lg:col-span-2"><KarmolSiteCard /></div>}
  </article>)}</div>
  <div className="mt-20"><h3 className="mb-8 text-2xl">{t(siteCopy.work.supportingTitle)}</h3><div className="grid gap-6 md:grid-cols-2">{supportingProjects.map((p) => <article key={p.id} className="overflow-hidden rounded-lg border border-border bg-card/80 backdrop-blur-sm"><img src={supportingImages[p.id]} alt={t(p.title)} className="aspect-[4/3] w-full object-cover" /><div className="p-5"><h4 className="text-lg">{t(p.title)}</h4><p className="mt-3 text-sm text-muted-foreground">{t(p.desc)}</p><Button asChild variant="link" className="mt-4 px-0"><a href={p.file || p.link} download={p.file ? p.file.split('/').pop() : undefined} target={p.link ? "_blank" : undefined} rel="noopener noreferrer">{p.file ? <Download className="me-2 h-4 w-4" /> : <ExternalLink className="me-2 h-4 w-4" />}{t(p.file ? siteCopy.work.download : siteCopy.work.viewPresentation)}</a></Button></div></article>)}</div></div>
  </div></section>

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { caseStudies, designTitles, experiences, featuredCampaigns, siteCopy, supportingProjects } from "@/content/portfolio";
+import { caseStudies, designTitles, experiences, featuredCampaigns, karmolSite, siteCopy, supportingProjects } from "@/content/portfolio";
 import { directionFor } from "@/lib/language";
 
 describe("portfolio case studies", () => {
@@ -53,8 +53,17 @@ describe("portfolio case studies", () => {
     expect(publicFiles.some((file) => /cv/i.test(file))).toBe(false);
   });
 
-  it("credits the reels gallery as AI-designed for La Soiree in both languages", () => {
-    const { description, credit } = siteCopy.reels;
+  it("features the Karmol website as built by Hiba in both languages", () => {
+    expect(karmolSite.url).toBe("https://hiba-karmol.ai.studio/");
+    expect(karmolSite.logo).toBe("https://hiba-karmol.ai.studio/assets/karmoul-logo-full.png");
+    expect(karmolSite.eyebrow.en).toContain("Hiba Saaidah");
+    expect(karmolSite.eyebrow.ar).toContain("هبة السعايدة");
+    expect(karmolSite.highlights).toHaveLength(4);
+    expect(karmolSite.cta.en).toBe("Explore the live website");
+    expect(karmolSite.cta.ar).toBe("استكشفي الموقع مباشرة");
+  });
+
+  it("credits the reels gallery as AI-designed for La Soiree in both languages", () => {    const { description, credit } = siteCopy.reels;
 
     expect(description.en).toContain("AI");
     expect(description.en).toContain("La Soiree");

@@ -18,3 +18,4 @@
 - [x] Arrange the reels gallery in tight paired columns with every video and photo at its full frame ratio.
 - [x] Feature Spanish Whisper and Victorian Elegance side by side at full size, remove all video zoom, and tighten the remaining gallery layout.
 - [x] Make every campaign and reels image/video load and play in local preview, published deployment, and mobile.
+- [x] Render the Karmol brand website card (logo, slogan, logo parts, live link) inside the Karmol case study.
