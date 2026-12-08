@@ -427,7 +427,7 @@ export const achievements = [
 export const karmolSite = {
   url: "https://hiba-karmol.ai.studio/",
   logo: "https://hiba-karmol.ai.studio/assets/karmoul-logo-full.png",
-  eyebrow: tx("Live brand experience", "تجربة علامة تفاعلية"),
+  eyebrow: tx("Designed & built by Hiba Saaidah · Live website", "من تصميم وتطوير هبة السعايدة · موقع تفاعلي"),
   title: tx("The Karmol Brand Website", "موقع هوية كرمول"),
   tagline: tx("“Karmol makes the flavor — it doesn't buy it.”", "«كرمول بصنع النكهة، ما بشتريها»"),
   description: tx(

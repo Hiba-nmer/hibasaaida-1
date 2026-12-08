@@ -415,7 +415,7 @@ var achievements = [
 var karmolSite = {
   url: "https://hiba-karmol.ai.studio/",
   logo: "https://hiba-karmol.ai.studio/assets/karmoul-logo-full.png",
-  eyebrow: tx("Live brand experience", "\u062A\u062C\u0631\u0628\u0629 \u0639\u0644\u0627\u0645\u0629 \u062A\u0641\u0627\u0639\u0644\u064A\u0629"),
+  eyebrow: tx("Designed & built by Hiba Saaidah \xB7 Live website", "\u0645\u0646 \u062A\u0635\u0645\u064A\u0645 \u0648\u062A\u0637\u0648\u064A\u0631 \u0647\u0628\u0629 \u0627\u0644\u0633\u0639\u0627\u064A\u062F\u0629 \xB7 \u0645\u0648\u0642\u0639 \u062A\u0641\u0627\u0639\u0644\u064A"),
   title: tx("The Karmol Brand Website", "\u0645\u0648\u0642\u0639 \u0647\u0648\u064A\u0629 \u0643\u0631\u0645\u0648\u0644"),
   tagline: tx("\u201CKarmol makes the flavor \u2014 it doesn't buy it.\u201D", "\xAB\u0643\u0631\u0645\u0648\u0644 \u0628\u0635\u0646\u0639 \u0627\u0644\u0646\u0643\u0647\u0629\u060C \u0645\u0627 \u0628\u0634\u062A\u0631\u064A\u0647\u0627\xBB"),
   description: tx(
