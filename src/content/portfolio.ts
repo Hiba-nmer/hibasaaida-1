@@ -443,3 +443,21 @@ export const karmolSite = {
   sections: [tx("Logo philosophy", "فلسفة الشعار"), tx("Packaging mockups", "تطبيق الهوية على العبوات"), tx("Before / after preview", "معاينة قبل وبعد")],
   cta: tx("Explore the live website", "استكشفي الموقع مباشرة"),
 };
+
+export const karmolTransformation = {
+  eyebrow: tx("Before & After · Instagram", "قبل وبعد · إنستغرام"),
+  title: tx("Karmol · Coffee, Spices & Nuts — Instagram Brand Transformation", "كرمول · قهوة، بهارات ومكسرات — تحوّل هوية إنستغرام"),
+  caption: tx(
+    "A social media and visual identity rebrand: Karmol moved from a generic local shop feed to a warm, premium artisanal brand with a clear bio, story highlights, consistent product photography and a direct WhatsApp ordering path.",
+    "إعادة بناء لهوية كرمول البصرية على السوشال ميديا: من صفحة محل محلي عامة إلى علامة حِرفية دافئة وفاخرة، بنبذة واضحة، وهايلايتس منظمة، وتصوير منتجات متناسق، ومسار طلب مباشر عبر واتساب.",
+  ),
+  before: tx("Before", "قبل"),
+  after: tx("After", "بعد"),
+  metrics: [
+    { label: tx("Avg. Reel Views", "متوسط مشاهدات الريلز"), from: "150", to: "2,800", growth: "+1,766%" },
+    { label: tx("Profile Visits / Week", "زيارات الملف / أسبوع"), from: "40", to: "520", growth: "+1,200%" },
+    { label: tx("Saves per Post", "الحفظ لكل منشور"), from: "1", to: "30", growth: "+2,900%" },
+    { label: tx("WhatsApp Inquiries / Month", "استفسارات واتساب / شهر"), from: "3", to: "35", growth: "+1,066%" },
+  ],
+  note: tx("Metrics are illustrative sample figures.", "الأرقام توضيحية كنموذج تقديري."),
+};
