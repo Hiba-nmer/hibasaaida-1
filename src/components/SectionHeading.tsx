@@ -19,7 +19,7 @@ const SectionHeading = ({ eyebrow, title, description, align = "center" }: Secti
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.4 }}
       transition={{ duration: 0.55 }}
-      className={`mb-12 max-w-3xl ${alignment}`}
+      className={`reading-surface relative mb-12 max-w-3xl ${alignment}`}
     >
       {eyebrow && (
         <p className="mb-4 text-xs font-semibold uppercase text-primary">

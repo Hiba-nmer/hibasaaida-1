@@ -38,7 +38,7 @@ const ExperienceSection = () => {
                     <div className="bg-card/80 backdrop-blur-sm border border-border rounded-xl p-6 hover:bg-card hover:border-primary/30 transition-all duration-300 group">
                       <div className="flex items-center justify-between mb-3">
                         <span className="text-xs px-3 py-1 rounded-full bg-primary/10 text-primary font-medium">{t(exp.period)}</span>
-                        <span className="text-3xl font-serif font-bold text-primary/15">{exp.num}</span>
+                        <span className="text-3xl font-serif font-bold text-primary/70">{exp.num}</span>
                       </div>
                       <h3 className="text-lg font-bold text-foreground">{t(exp.company)}</h3>
                       <p className="text-primary text-sm mt-1">{t(exp.role)}</p>

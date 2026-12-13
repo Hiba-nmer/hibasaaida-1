@@ -220,7 +220,8 @@ const StarField = () => {
   return (
     <canvas
       ref={canvasRef}
-      className="fixed inset-0 w-full h-full pointer-events-none"
+      aria-hidden="true"
+      className="portfolio-stars fixed inset-0 w-full h-full pointer-events-none"
       style={{ zIndex: 0 }}
     />
   );

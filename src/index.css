@@ -20,7 +20,7 @@
     --secondary-foreground: 0 0% 90%;
 
     --muted: 260 15% 15%;
-    --muted-foreground: 260 10% 60%;
+    --muted-foreground: 260 10% 78%;
 
     --accent: 330 85% 60%;
     --accent-foreground: 0 0% 100%;
@@ -88,6 +88,29 @@
   .space-bg {
     position: relative;
     overflow: hidden;
+  }
+
+  .portfolio-page {
+    isolation: isolate;
+  }
+
+  .portfolio-page > section,
+  .portfolio-page > footer {
+    position: relative;
+    z-index: 1;
+  }
+
+  .portfolio-stars {
+    opacity: 0.24;
+    mask-image: linear-gradient(to right, #000, rgba(0, 0, 0, 0.3) 25%, rgba(0, 0, 0, 0.3) 75%, #000);
+  }
+
+  .reading-surface {
+    background: radial-gradient(ellipse at center, hsl(var(--background) / 0.96) 0%, hsl(var(--background) / 0.8) 55%, hsl(var(--background) / 0) 75%);
+  }
+
+  @media (max-width: 767px) {
+    .portfolio-stars { opacity: 0.16; }
   }
 
   @keyframes twinkle {

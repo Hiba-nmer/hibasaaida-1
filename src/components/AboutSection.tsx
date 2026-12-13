@@ -36,7 +36,7 @@ const AboutSection = () => {
                 className="bg-card/80 backdrop-blur-sm border border-border rounded-xl p-6 hover:bg-card transition-all duration-300 group"
               >
                 <div className="flex items-start gap-4">
-                  <span className="text-4xl font-serif font-bold text-primary/20 group-hover:text-primary/40 transition-colors shrink-0">{card.num}</span>
+                  <span className="text-4xl font-serif font-bold text-primary/70 group-hover:text-primary transition-colors shrink-0">{card.num}</span>
                   <div>
                     <h3 className="text-xl font-bold text-foreground mb-2">{t(card.title)}</h3>
                     <p className="text-muted-foreground leading-relaxed text-sm">{t(card.desc)}</p>

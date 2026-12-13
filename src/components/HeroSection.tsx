@@ -7,7 +7,7 @@ const HeroSection = () => {
   const { t } = useLanguage();
   const c = siteCopy.hero;
   return <section id="home" className="relative flex min-h-[85svh] items-center justify-center px-6 pb-16 pt-32">
-    <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .8 }} className="relative z-10 max-w-4xl text-center">
+      <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .8 }} className="reading-surface relative z-10 max-w-4xl text-center">
       <p className="mb-6 text-sm text-primary">{t(c.eyebrow)}</p>
       <h1 className="text-5xl font-bold leading-tight text-foreground md:text-7xl lg:text-8xl">{t(c.name)}</h1>
       <p className="mx-auto mt-7 max-w-3xl text-xl leading-relaxed text-primary md:text-2xl">{t(c.roles)}</p>
