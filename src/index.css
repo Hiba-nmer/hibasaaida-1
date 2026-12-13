@@ -97,7 +97,6 @@
   .portfolio-page > section,
   .portfolio-page > footer {
     position: relative;
-    z-index: 1;
   }
 
   .portfolio-stars {
