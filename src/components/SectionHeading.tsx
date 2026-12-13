@@ -22,7 +22,7 @@ const SectionHeading = ({ eyebrow, title, description, align = "center" }: Secti
       className={`reading-surface relative mb-12 max-w-3xl ${alignment}`}
     >
       {eyebrow && (
-        <p className="mb-4 text-xs font-semibold uppercase text-primary">
+        <p className="mb-4 text-sm font-semibold uppercase text-primary">
           {t(eyebrow)}
         </p>
       )}
@@ -30,7 +30,7 @@ const SectionHeading = ({ eyebrow, title, description, align = "center" }: Secti
         {t(title)}
       </h2>
       {description && (
-        <p className="mt-5 text-base leading-relaxed text-muted-foreground md:text-lg">
+        <p className="mt-5 text-base font-medium leading-relaxed text-muted-foreground md:text-lg">
           {t(description)}
         </p>
       )}

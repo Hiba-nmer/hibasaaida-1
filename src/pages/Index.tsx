@@ -39,7 +39,7 @@ const Index = () => {
   }, []);
 
   return (
-    <div className="min-h-screen space-bg portfolio-page">
+    <div className="min-h-screen space-bg">
       <LoadingScreen isLoading={isLoading} />
       <StarField />
       <Navbar />

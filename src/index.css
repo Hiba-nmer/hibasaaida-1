@@ -90,26 +90,8 @@
     overflow: hidden;
   }
 
-  .portfolio-page {
-    isolation: isolate;
-  }
-
-  .portfolio-page > section,
-  .portfolio-page > footer {
-    position: relative;
-  }
-
-  .portfolio-stars {
-    opacity: 0.24;
-    mask-image: linear-gradient(to right, #000, rgba(0, 0, 0, 0.3) 25%, rgba(0, 0, 0, 0.3) 75%, #000);
-  }
-
   .reading-surface {
-    background: radial-gradient(ellipse at center, hsl(var(--background) / 0.96) 0%, hsl(var(--background) / 0.8) 55%, hsl(var(--background) / 0) 75%);
-  }
-
-  @media (max-width: 767px) {
-    .portfolio-stars { opacity: 0.16; }
+    text-shadow: 0 1px 3px hsl(var(--background) / 0.9);
   }
 
   @keyframes twinkle {
